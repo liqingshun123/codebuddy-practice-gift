@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBuddy 实战礼</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        .gift-box {
+            font-size: 80px;
+            margin: 30px 0;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .description {
+            color: #666;
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .resources {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .resource-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .resource-item:last-child {
+            border-bottom: none;
+        }
+        .icon {
+            font-size: 24px;
+            margin-right: 15px;
+        }
+        .text {
+            color: #495057;
+        }
+        .success-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 10px 30px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 实战礼已领取！</h1>
+        <div class="gift-box">🎁</div>
+        <p class="description">
+            恭喜你成功部署项目！<br>
+            腾讯云基础资源包已激活
+        </p>
+        <div class="resources">
+            <div class="resource-item">
+                <span class="icon">☁️</span>
+                <span class="text">轻量应用服务器体验资源</span>
+            </div>
+            <div class="resource-item">
+                <span class="icon">🗄️</span>
+                <span class="text">CloudBase 基础版资源包</span>
+            </div>
+            <div class="resource-item">
+                <span class="icon">🚀</span>
+                <span class="text">免费部署服务</span>
+            </div>
+        </div>
+        <div class="success-badge">✓ 部署成功</div>
+    </div>
+</body>
+</html>
